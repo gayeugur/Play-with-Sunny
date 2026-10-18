@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Xcode kullanıcı dosyaları
+xcuserdata/
+*.xcuserstate
+
+# Derleme çıktıları
+build/
+DerivedData/
+*.ipa
+*.xcarchive
+*.dSYM/
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+
+# Gizli anahtarlar ve imzalama dosyaları
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
